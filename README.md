@@ -1,7 +1,7 @@
 # Xartool
 Lightweight and efficient system utility for Windows. 
 
-![Application window screenshot](assets/screenshot.png)
+![Application window screenshot](app/assets/screenshot.png)
 
 ## File Management   
 - Uninstaller – list of installed programs, sorting, sizes, batch uninstall
